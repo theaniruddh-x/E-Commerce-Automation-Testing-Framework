@@ -1,0 +1,25 @@
+# Maven build output
+target/
+
+# Test execution artifacts and logs
+logs/
+screenshots/
+reports/*.html
+reports/screenshots/
+test-output/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log

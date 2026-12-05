@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Automated Test Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Login Module Tests">
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="Product Module Tests">
+        <classes>
+            <class name="tests.ProductTests"/>
+        </classes>
+    </test>
+
+    <test name="Cart Module Tests">
+        <classes>
+            <class name="tests.CartTests"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Module Tests">
+        <classes>
+            <class name="tests.CheckoutTests"/>
+        </classes>
+    </test>
+
+    <test name="End-to-End User Journey Tests">
+        <classes>
+            <class name="tests.EndToEndTests"/>
+        </classes>
+    </test>
+
+</suite>
